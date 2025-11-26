@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css">
+    <title>Rashmi | Portfolio</title>
+    
+</head>
+<body>
+    <header id="header">
+        <h1>Rashmi</h1>
+        <nav id="navMenu">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="hamburger" id="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+
+        <div class="dark-toggle" id="darkToggle">🌙</div>
+    </header>
+
+    <section id="home" class="home">
+        <div class="home-text">
+            <h2>Hello, I'm Rashmi 👋</h2>
+            <p>I'm a passionate Web Developer skilled in HTML, CSS, JavaScript, and React. I love building beautiful and responsive websites.</p>
+        </div>
+        <img src="me.jpeg" alt="Profile Photo" />
+    </section>
+
+    <section id="about" class="section">
+        <h2>About Me</h2>
+        <p>Hello! I'm Rashmi, a dedicated and enthusiastic web developer who enjoys creating user-friendly and visually appealing websites.</p>
+    </section>
+
+    <section id="projects" class="section">
+        <h2>Projects</h2>
+        <div class="projects">
+            <div class="project-card"><h3>Weather App</h3><p>Real-time weather data using API.</p></div>
+            <div class="project-card"><h3>Responsive Landing Page
+</h3><p></p></div>
+            <div class="project-card"><h3>stopwatch web application</h3><p></p></div>
+            <div class="project-card"><h3>Tic Tac Toe</h3><p>Responsive JavaScript game.</p></div>
+            
+        </div>
+    </section>
+
+    <section id="contact" class="section">
+        <h2>Contact Me</h2>
+        <div class="contact-box">
+            <input type="text" placeholder="Your Name" />
+            <input type="email" placeholder="Your Email" />
+            <textarea rows="5" placeholder="Your Message"></textarea>
+            <button>Send Message</button>
+        </div>
+    </section>
+
+    <footer>© 2025 Rashmi | All Rights Reserved</footer>
+
+    <script>
+        const header = document.getElementById('header');
+        const hamburger = document.getElementById('hamburger');
+        const navMenu = document.getElementById('navMenu');
+        const darkToggle = document.getElementById('darkToggle');
+
+        // Navbar Scroll Effect
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) header.classList.add('scrolled');
+            else header.classList.remove('scrolled');
+        });
+
+        // // Hamburger Menu
+        // hamburger.addEventListener('click', () => {}
+        darkToggle.addEventListener('click', () => {
+document.body.classList.toggle('dark');
+
+
+darkToggle.textContent = document.body.classList.contains('dark') ? '☀️' : '🌙';
+        })
+
+    </script>
+</body>
